@@ -1,0 +1,98 @@
+.site-navbar {
+  min-height: 86px;
+  padding: 14px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: rgba(10, 9, 11, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #29232a;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-logo img {
+  height: 54px;
+  width: auto;
+  display: block;
+}
+
+.site-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.site-nav-links a {
+  color: #d5cdd2;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease;
+}
+
+.site-nav-links a:hover {
+  color: #f2b6ce;
+}
+
+.site-auth-button {
+  border: 1px solid #d98baa;
+  padding: 11px 22px;
+  text-decoration: none;
+  color: #f5f1f3;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  border-radius: 4px;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-auth-button:hover {
+  background: #d98baa;
+  color: #0a090b;
+  border-color: #f2b6ce;
+}
+
+@media (max-width: 850px) {
+  .site-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px 5%;
+    gap: 14px;
+  }
+
+  .site-nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .site-logo img {
+    height: 46px;
+  }
+}
+
+@media (max-width: 550px) {
+  .site-nav-links {
+    gap: 14px;
+  }
+
+  .site-nav-links a {
+    font-size: 12px;
+  }
+
+  .site-auth-button {
+    padding: 9px 16px;
+    font-size: 10px;
+  }
+}

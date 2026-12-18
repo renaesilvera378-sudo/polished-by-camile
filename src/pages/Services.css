@@ -1,0 +1,372 @@
+.services-page {
+  background: #0a090b;
+  min-height: 100vh;
+  color: #f5f1f3;
+}
+
+/* HEADER */
+
+.services-header {
+  min-height: 90px;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #29232a;
+}
+
+.services-logo {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  letter-spacing: 3px;
+  color: #f5f1f3;
+  text-decoration: none;
+}
+
+.services-logo span {
+  display: block;
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 6px;
+  color: #d98baa;
+}
+
+.services-header nav {
+  display: flex;
+  gap: 30px;
+}
+
+.services-header nav a {
+  color: #d5cdd2;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.services-header nav a:hover {
+  color: #d98baa;
+}
+
+.services-book-button {
+  border: 1px solid #d98baa;
+  padding: 13px 25px;
+  text-decoration: none;
+  color: #f5f1f3;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* PAGE INTRODUCTION */
+
+.services-hero {
+  text-align: center;
+  padding: 110px 20px;
+  background:
+    linear-gradient(rgba(10, 9, 11, 0.8), rgba(10, 9, 11, 0.9)),
+    url("https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1600&q=85");
+
+  background-position: center;
+  background-size: cover;
+}
+
+.services-hero > p:first-child,
+.services-title > p,
+.services-cta > p {
+  color: #d98baa;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.services-hero h1 {
+  font-family: Georgia, serif;
+  font-size: 65px;
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+.services-hero h1 span,
+.services-cta h2 span {
+  color: #d98baa;
+  font-style: italic;
+}
+
+.services-hero > p:last-child {
+  color: #d5cdd2;
+  line-height: 2;
+  font-size: 14px;
+}
+
+/* SERVICES GRID */
+
+.services-list {
+  padding: 100px 8%;
+}
+
+.services-title {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.services-title h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: normal;
+}
+
+.services-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.services-page-card {
+  background: #171419;
+  overflow: hidden;
+}
+
+.services-page-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.services-page-card:hover img {
+  transform: scale(1.04);
+}
+
+.services-card-content {
+  padding: 30px;
+}
+
+.services-card-content h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.services-card-content p {
+  color: #b9afb5;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.services-card-content a {
+  color: #d98baa;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+/* BOOKING CALL TO ACTION */
+
+.services-cta {
+  text-align: center;
+  padding: 100px 20px;
+  background: #171419;
+}
+
+.services-cta h2 {
+  font-family: Georgia, serif;
+  font-size: 45px;
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+.services-cta > a {
+  display: inline-block;
+  padding: 17px 30px;
+  background: #d98baa;
+  color: #0a090b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+
+.services-footer {
+  text-align: center;
+  padding: 55px 20px 25px;
+}
+
+.services-footer h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  letter-spacing: 2px;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.services-footer h2 span {
+  color: #d98baa;
+}
+
+.services-footer p {
+  color: #b9afb5;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 850px) {
+  .services-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .services-header nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .services-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .services-header nav {
+    gap: 15px;
+  }
+
+  .services-header nav a {
+    font-size: 11px;
+  }
+
+  .services-book-button {
+    display: none;
+  }
+
+  .services-hero h1 {
+    font-size: 45px;
+  }
+
+  .services-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-cta h2 {
+    font-size: 34px;
+  }
+}
+
+/* LIVE FIRESTORE SERVICES & ADD-ONS */
+
+.services-status {
+  text-align: center;
+  color: #b8aeb7;
+  font-size: 15px;
+  padding: 30px 0;
+}
+
+.services-status.error {
+  color: #f2b6ce;
+}
+
+.service-category-block {
+  margin-bottom: 60px;
+}
+
+.category-heading {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+  color: #f5f1f3;
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #342832;
+}
+
+.live-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.live-service-card,
+.live-addon-card {
+  background: #171419;
+  border: 1px solid #342832;
+  border-radius: 10px;
+  padding: 26px;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.live-service-card:hover,
+.live-addon-card:hover {
+  border-color: #d98baa;
+  transform: translateY(-2px);
+}
+
+.live-service-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.live-service-top h4 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: normal;
+  color: #f5f1f3;
+}
+
+.service-price {
+  color: #f2b6ce;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.live-service-desc {
+  color: #b8aeb7;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.live-service-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.service-duration {
+  color: #80618f;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.live-service-footer a {
+  color: #d98baa;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.addons-section {
+  margin-top: 80px;
+  padding-top: 60px;
+  border-top: 1px solid #29232a;
+}
+
+.live-addons-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+@media (max-width: 850px) {
+  .live-services-grid,
+  .live-addons-grid {
+    grid-template-columns: 1fr;
+  }
+}
